@@ -1,7 +1,7 @@
 {
   "dealership": "Comox Valley Vw",
-  "generated_at": "2026-12-10T12:29:23",
-  "vehicle_count": 122,
+  "generated_at": "2026-12-10T12:44:25",
+  "vehicle_count": 127,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -877,17 +877,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Jetta Comfortline Autoin Courtenay",
-      "vin": "3VWSW7BU9TM033755",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/6986558aaabd.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 34512.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Volkswagen Taos Comfortline 4motionin Courtenay",
       "vin": "3VVVC7B2XTM018982",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/59fef7f042ff.html",
@@ -907,17 +896,6 @@
       "model": "Taos",
       "condition": "new",
       "price": 40637.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Taos Highline 4motionin Courtenay",
-      "vin": "3VV4C7B20TM040534",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/813ef9da2309.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new",
-      "price": 42437.0,
       "price_currency": "CAD"
     },
     {
@@ -943,6 +921,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Volkswagen Taos Trendline 4motionin Courtenay",
+      "vin": "3VV8C7B25TM056052",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/82dba97abf1a.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 32137.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Volkswagen Tiguan Comfortline 4motionin Courtenay",
       "vin": "3VVMR7RM5TM016316",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/b12ed726e635.html",
@@ -954,17 +943,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Tiguan Comfortline 4motionin Courtenay",
-      "vin": "3VVMR7RM4TM017134",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/e01468c11bf2.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 45562.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Volkswagen Tiguan Trendline 4motionin Courtenay",
       "vin": "3VVBR7RM5TM051350",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/4bef48e4f4bd.html",
@@ -972,7 +950,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 41562.0,
+      "price": 37562.0,
       "price_currency": "CAD"
     },
     {
@@ -1064,6 +1042,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Volkswagen Atlas Execline 2.0 Tsiin Courtenay",
+      "vin": "1V2F53DH9VC517976",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/7775f3d7fbbc.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "new",
+      "price": 69012.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen GLI Sedanin Courtenay",
       "vin": "3VW2M7BUXVM012423",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/88e4b9498fe0.html",
@@ -1075,6 +1064,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Volkswagen Golf R DSGin Courtenay",
+      "vin": "WVWJB7CD6VW152813",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/64b9b5dd6e82.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Golf R",
+      "condition": "new",
+      "price": 57762.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Courtenay",
       "vin": "3VWSW7BU9VM008857",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/1884787166da.html",
@@ -1082,7 +1082,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 33262.0,
+      "price": 35312.0,
       "price_currency": "CAD"
     },
     {
@@ -1115,7 +1115,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 34462.0,
+      "price": 36637.0,
       "price_currency": "CAD"
     },
     {
@@ -1126,7 +1126,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 40262.0,
+      "price": 42437.0,
       "price_currency": "CAD"
     },
     {
@@ -1149,6 +1149,28 @@
       "model": "Taos",
       "condition": "new",
       "price": 42937.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Trendline 4motionin Courtenay",
+      "vin": "3VV8D7B27VM032836",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/a0be6084effa.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 36637.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline 4motionin Courtenay",
+      "vin": "3VVUD7B20VM033616",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/82e8c8f93e4d.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40237.0,
       "price_currency": "CAD"
     },
     {
@@ -1226,6 +1248,39 @@
       "model": "Tiguan",
       "condition": "new",
       "price": 48862.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Tiguan Trendline 4motionin Courtenay",
+      "vin": "3VVBR7RM0VM019974",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/13a6d6e539c3.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 41862.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Tiguan Highline Turbo Rin Courtenay",
+      "vin": "3VVUW7RM2VM022280",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/056eae59e164.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 54362.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Tiguan Comfortline R-Linein Courtenay",
+      "vin": "3VVGR7RM7VM026779",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/new/7fda056a5f50.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 49362.0,
       "price_currency": "CAD"
     }
   ]
