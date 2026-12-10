@@ -1,16 +1,40 @@
 {
   "dealership": "Comox Valley Vw",
-  "generated_at": "2026-11-18T19:42:57",
+  "generated_at": "2026-12-10T12:29:23",
   "vehicle_count": 122,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Volkswagen Golf Wagon 2012 for salein Courtenay",
-      "vin": "3VWML7AJ8CM628864",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/23de982510da.html",
+      "name": "Nissan LEAF 2015 for salein Courtenay",
+      "vin": "1N4AZ0CPXFC308437",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/f6cf1e9d6ab5.html",
       "condition": "used",
-      "price": 14745.0,
+      "price": 11600.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q3 2017 for salein Courtenay",
+      "vin": "WA1GCCFS2HR002866",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/925f7ef933f4.html",
+      "condition": "used",
+      "price": 20745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Infiniti QX60 2017 for salein Courtenay",
+      "vin": "5N1DL0MM6HC557331",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/4baab4323442.html",
+      "condition": "used",
+      "price": 18745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW X4 2018 for salein Courtenay",
+      "vin": "5UXXW7C52J0W64460",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/605e5a6cbb67.html",
+      "condition": "used",
+      "price": 20745.0,
       "price_currency": "CAD"
     },
     {
@@ -46,11 +70,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Tiguan 2021 for salein Courtenay",
-      "vin": "3VV0B7AX4MM150552",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/8c357c7c44c6.html",
+      "name": "Volkswagen Atlas Cross Sport 2022 for salein Courtenay",
+      "vin": "1V2FE2CA6NC227886",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/b65a5d672f1b.html",
       "condition": "used",
-      "price": 23650.0,
+      "price": 33745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2023 for salein Courtenay",
+      "vin": "1V2BE2CA9PC225888",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/dee6aee4a6ae.html",
+      "condition": "used",
+      "price": 38745.0,
       "price_currency": "CAD"
     },
     {
@@ -74,7 +106,7 @@
       "vin": "3VVFB7AX8PM080519",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/423c6847087d.html",
       "condition": "used",
-      "price": 27650.0,
+      "price": 26550.0,
       "price_currency": "CAD"
     },
     {
@@ -83,14 +115,6 @@
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/bc4955ccde09.html",
       "condition": "used",
       "price": 44745.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Atlas Cross Sport 2024 for salein Courtenay",
-      "vin": "1V2FE2CA6RC263390",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/04465fdd1fae.html",
-      "condition": "used",
-      "price": 44250.0,
       "price_currency": "CAD"
     },
     {
@@ -110,40 +134,16 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Taos 2024 for salein Courtenay",
-      "vin": "3VVEX7B2XRM008594",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/7901ae9ae56c.html",
-      "condition": "used",
-      "price": 25650.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Tiguan 2024 for salein Courtenay",
-      "vin": "3VV2B7AXXRM124411",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/ca57c62663ff.html",
-      "condition": "used",
-      "price": 30650.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Audi Q3 2025 for salein Courtenay",
       "vin": "WA1EECF31S1112355",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/c5e00596bbee.html",
       "condition": "used",
-      "price": 39650.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Audi Q5 2025 for salein Courtenay",
-      "vin": "WA14AAFY5S2007836",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/4e85aa68ae48.html",
-      "condition": "used",
-      "price": 55250.0,
+      "price": 37650.0,
       "price_currency": "CAD"
     },
     {
       "name": "Volkswagen ID. Buzz 2025 for salein Courtenay",
-      "vin": "WVG6YVEB5SH038608",
+      "vin": "WVG6YVEB6SH029920",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/f2908347cccd.html",
       "condition": "used",
       "price": 69745.0,
@@ -154,7 +154,7 @@
       "vin": "3VVMR7RMXSM010249",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/fd7ae6aa765f.html",
       "condition": "used",
-      "price": 38250.0,
+      "price": 36650.0,
       "price_currency": "CAD"
     },
     {
@@ -178,7 +178,7 @@
       "vin": "3VVUC7B25TM010011",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/189b8e36189d.html",
       "condition": "used",
-      "price": 33745.0,
+      "price": 33550.0,
       "price_currency": "CAD"
     },
     {
@@ -302,14 +302,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Volkswagen Golf Wagon 4dr TDI Man Highlinein Courtenay",
-      "vin": "3VWML7AJ8CM628864",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/3356e45621fd.html",
-      "year": 2012,
-      "make": "Volkswagen",
-      "model": "Golf",
+      "name": "2015 Nissan LEAF 4dr HB SLin Courtenay",
+      "vin": "1N4AZ0CPXFC308437",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/6f5273369dab.html",
+      "year": 2015,
+      "make": "Nissan",
+      "model": "Leaf",
       "condition": "used",
-      "price": 14745.0,
+      "price": 11600.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Audi Q3 quattro 4dr 2.0T Technikin Courtenay",
+      "vin": "WA1GCCFS2HR002866",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/322aad24060a.html",
+      "year": 2017,
+      "make": "Audi",
+      "model": "Q3",
+      "condition": "used",
+      "price": 20745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Infiniti QX60 AWD 4drin Courtenay",
+      "vin": "5N1DL0MM6HC557331",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/61af7660d66c.html",
+      "year": 2017,
+      "make": "Infiniti",
+      "model": "QX60",
+      "condition": "used",
+      "price": 18745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 BMW X4 Sports Activity Coupein Courtenay",
+      "vin": "5UXXW7C52J0W64460",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/e57b1f6704f9.html",
+      "year": 2018,
+      "make": "BMW",
+      "model": "X4",
+      "condition": "used",
+      "price": 20745.0,
       "price_currency": "CAD"
     },
     {
@@ -379,14 +412,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Volkswagen Tiguan Trendline 4MOTIONin Courtenay",
-      "vin": "3VV0B7AX4MM150552",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/0bb45c36ff2e.html",
-      "year": 2021,
+      "name": "2022 Volkswagen Atlas Cross Sport Execline 3.6 FSI 4MOTIONin Courtenay",
+      "vin": "1V2FE2CA6NC227886",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/ba03537affbb.html",
+      "year": 2022,
       "make": "Volkswagen",
-      "model": "Tiguan",
+      "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 23650.0,
+      "price": 33745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Atlas Cross Sport Highline 3.6 FSI 4MOTIONin Courtenay",
+      "vin": "1V2BE2CA9PC225888",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/a169b6fd5e16.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "used",
+      "price": 38745.0,
       "price_currency": "CAD"
     },
     {
@@ -398,17 +442,6 @@
       "model": "ID.4",
       "condition": "used",
       "price": 39650.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Volkswagen Taos Trendline FWDin Courtenay",
-      "vin": "3VVCX7B29PM342023",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/da3d533ad123.html",
-      "year": 2023,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 19250.0,
       "price_currency": "CAD"
     },
     {
@@ -445,17 +478,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Atlas Cross Sport Execline 2.0 TSI 4MOTIONin Courtenay",
-      "vin": "1V2FE2CA6RC263390",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/6597ffb5ac3d.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used",
-      "price": 44250.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Volkswagen ID.4 RWDin Courtenay",
       "vin": "1V2KMPE89RC008015",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/0a7c17c173b4.html",
@@ -478,28 +500,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Taos Comfortline FWDin Courtenay",
-      "vin": "3VVEX7B2XRM008594",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/cd189b98aa46.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 25650.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Volkswagen Tiguan Comfortline 4MOTIONin Courtenay",
-      "vin": "3VV2B7AXXRM124411",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/6df6535ee8c1.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 30650.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Audi Q3 Progressiv 45 TFSI quattroin Courtenay",
       "vin": "WA1EECF31S1112355",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/1cdb38189459.html",
@@ -507,7 +507,7 @@
       "make": "Audi",
       "model": "Q3",
       "condition": "used",
-      "price": 39650.0,
+      "price": 37650.0,
       "price_currency": "CAD"
     },
     {
@@ -518,30 +518,39 @@
       "make": "Audi",
       "model": "Q3",
       "condition": "used",
-      "price": 39650.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Audi Q5 Progressiv 45 TFSI quattroin Courtenay",
-      "vin": "WA14AAFY5S2007836",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/f448ee0b5dd8.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "Q5",
-      "condition": "used",
-      "price": 55250.0,
+      "price": 37650.0,
       "price_currency": "CAD"
     },
     {
       "name": "2025 Volkswagen ID. Buzz 1st Edition 4MOTIONin Courtenay",
-      "vin": "WVG6YVEB5SH038608",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/49244adbd6d1.html",
+      "vin": "WVG6YVEB2SH038436",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/86738e530f38.html",
       "year": 2025,
       "make": "Volkswagen",
       "model": "ID. Buzz",
       "condition": "used",
       "price": 69745.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen ID. Buzz 1st Edition 4MOTIONin Courtenay",
+      "vin": "WVG6YVEB6SH025348",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/052b89ccb0e4.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "ID. Buzz",
+      "condition": "used",
+      "price": 71745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen ID. Buzz 1st Edition 4motionin Courtenay",
+      "vin": "WVG6YVEB6SH029920",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/6d32f623e35f.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "ID. Buzz",
+      "condition": "used"
     },
     {
       "name": "2025 Volkswagen Tiguan Comfortline 4MOTIONin Courtenay",
@@ -562,7 +571,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 48250.0,
+      "price": 46650.0,
       "price_currency": "CAD"
     },
     {
@@ -573,7 +582,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 48250.0,
+      "price": 46550.0,
       "price_currency": "CAD"
     },
     {
@@ -599,37 +608,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT4in Courtenay",
-      "vin": "3GTUUEE82TG224856",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/c21c4e0342e7.html",
+      "name": "2026 GMC Sierra 1500 Crew Cab Short Box 4in Courtenay",
+      "vin": "1GTUUGELXTZ298378",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/a779a62be6eb.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT4in Courtenay",
-      "condition": "used",
-      "price": 77745.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT4in Courtenay",
-      "vin": "3GTUUEE86TG226111",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/021c177988c6.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT4in Courtenay",
-      "condition": "used",
-      "price": 77745.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT4in Courtenay",
-      "vin": "3GTUUEE86TG255821",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/22e0f6829e0a.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT4in Courtenay",
-      "condition": "used",
-      "price": 77745.0,
-      "price_currency": "CAD"
+      "model": "Sierra 1500 Crew Cab Short Box 4in Courtenay",
+      "condition": "used"
     },
     {
       "name": "2026 Toyota Tacoma 4x4 Double Cab Auto SBin Courtenay",
@@ -650,7 +635,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 33745.0,
+      "price": 33550.0,
       "price_currency": "CAD"
     },
     {
@@ -695,6 +680,17 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 50745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Tiguan Highline Turbo R-Line 4MOTIONin Courtenay",
+      "vin": "3VVUW7RM2TM053459",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-vw-mirror/used/b35f7664587a.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan Highline Turbo R-Line 4MOTIONin Courtenay",
+      "condition": "used",
+      "price": 45745.0,
       "price_currency": "CAD"
     },
     {
